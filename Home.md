@@ -1,1 +1,1 @@
-Welcome to the Retro_Console_Faqs wiki!
+这里是开源掌机的Wiki页面，目前主要收集和整理一部分常见的使用问题。
